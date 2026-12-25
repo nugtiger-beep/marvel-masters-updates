@@ -1,0 +1,21 @@
+{
+  "archiveByteCount" : 57345996,
+  "archiveFilename" : "UniversalCatalog.sqlite.lzma",
+  "archiveSHA256" : "5000040b3f8fba6dfa248004da77947d94ed6cb34244fca587af1492bcf90bfa",
+  "compression" : "lzma",
+  "databaseByteCount" : 398733312,
+  "databaseSHA256" : "bd680f1e127f19f2785de22895dd6ace44b1a44178ad372205271d03732480d2",
+  "identityCount" : 37025,
+  "priceSnapshotCount" : 147169,
+  "priceSnapshotSource" : {
+    "acquiredAt" : "2026-12-25T20:47:30Z",
+    "providerUpdatedAt" : "2026-12-25T10:06:28Z",
+    "sourceFilename" : "default-cards.jsonl",
+    "sourceProviderID" : "scryfall"
+  },
+  "printingCount" : 104405,
+  "publishedAt" : "2026-12-25T20:53:18Z",
+  "registryDigest" : "3375044fbd86a518a59ccce24782191c015c305767a19dcd23b303872a9edeb8",
+  "releaseID" : "CC-MTG-20261225100628-153",
+  "schemaVersion" : 1
+}

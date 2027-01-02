@@ -35,84 +35,84 @@
     "artifacts": [
       {
         "byteCount": 823,
-        "downloadURL": "https://raw.githubusercontent.com/nugtiger-beep/marvel-masters-updates/main/Releases/86910bd045c2c6def3b885d09020078070f2a92691d54832abd3f7f7710b1058/Catalog/CatalogSnapshotManifest.json",
+        "downloadURL": "https://raw.githubusercontent.com/nugtiger-beep/marvel-masters-updates/main/Releases/fd3649a7f9e64184971359f0a0fca2af90201e36c7ea81e08cb63e82715f5a8a/Catalog/CatalogSnapshotManifest.json",
         "filename": "CatalogSnapshotManifest.json",
-        "sha256": "873b8470fc089af337be8004b2c3a86d5fca9cc2511cfbc943a9ad7e90dad4f9"
+        "sha256": "11bc4715b569044fddedc804d6751f8391ddfdc527ef4a71d1f41a0d7ef55b29"
       },
       {
-        "byteCount": 57040304,
-        "downloadURL": "https://raw.githubusercontent.com/nugtiger-beep/marvel-masters-updates/main/Releases/86910bd045c2c6def3b885d09020078070f2a92691d54832abd3f7f7710b1058/Catalog/UniversalCatalog.sqlite.lzma",
+        "byteCount": 57036384,
+        "downloadURL": "https://raw.githubusercontent.com/nugtiger-beep/marvel-masters-updates/main/Releases/fd3649a7f9e64184971359f0a0fca2af90201e36c7ea81e08cb63e82715f5a8a/Catalog/UniversalCatalog.sqlite.lzma",
         "filename": "UniversalCatalog.sqlite.lzma",
-        "sha256": "34966187d61c11ece5dea8feb63535d661743f18981cf51e2e487aa18a4cc65a"
+        "sha256": "ed928070c6bedf7766a328530adeaf6842ac92c895c73977d4031b664afe639c"
       }
     ],
     "moduleGeneration": {
       "artifacts": [
         {
           "byteCount": 6671,
-          "downloadURL": "https://raw.githubusercontent.com/nugtiger-beep/marvel-masters-updates/main/Releases/86910bd045c2c6def3b885d09020078070f2a92691d54832abd3f7f7710b1058/Modules/MastersModuleGeneration.json",
+          "downloadURL": "https://raw.githubusercontent.com/nugtiger-beep/marvel-masters-updates/main/Releases/fd3649a7f9e64184971359f0a0fca2af90201e36c7ea81e08cb63e82715f5a8a/Modules/MastersModuleGeneration.json",
           "filename": "MastersModuleGeneration.json",
-          "sha256": "c9f9350052b8c00c74e69c13e5692b428ab111b1507e5a409e5b08360a40210e"
+          "sha256": "ebf98aa55536f71a065194dff5b166e3e9f59f072fdbe915c1c032e5aa189706"
         },
         {
           "byteCount": 10633322,
-          "downloadURL": "https://raw.githubusercontent.com/nugtiger-beep/marvel-masters-updates/main/Releases/86910bd045c2c6def3b885d09020078070f2a92691d54832abd3f7f7710b1058/Modules/dominaria-block.json",
+          "downloadURL": "https://raw.githubusercontent.com/nugtiger-beep/marvel-masters-updates/main/Releases/fd3649a7f9e64184971359f0a0fca2af90201e36c7ea81e08cb63e82715f5a8a/Modules/dominaria-block.json",
           "filename": "dominaria-block.json",
           "sha256": "630a3bb479ba2d055488f60e9cb958d4ff92463b11271c7bd9206f911755bfad"
         },
         {
           "byteCount": 694627,
-          "downloadURL": "https://raw.githubusercontent.com/nugtiger-beep/marvel-masters-updates/main/Releases/86910bd045c2c6def3b885d09020078070f2a92691d54832abd3f7f7710b1058/Modules/first-age-block.json",
+          "downloadURL": "https://raw.githubusercontent.com/nugtiger-beep/marvel-masters-updates/main/Releases/fd3649a7f9e64184971359f0a0fca2af90201e36c7ea81e08cb63e82715f5a8a/Modules/first-age-block.json",
           "filename": "first-age-block.json",
           "sha256": "1fd7441f311896bc34d25573801ed1fcd6b6d99125ad2a226026ab3370baa44f"
         },
         {
           "byteCount": 1794788,
-          "downloadURL": "https://raw.githubusercontent.com/nugtiger-beep/marvel-masters-updates/main/Releases/86910bd045c2c6def3b885d09020078070f2a92691d54832abd3f7f7710b1058/Modules/horsey-block.json",
+          "downloadURL": "https://raw.githubusercontent.com/nugtiger-beep/marvel-masters-updates/main/Releases/fd3649a7f9e64184971359f0a0fca2af90201e36c7ea81e08cb63e82715f5a8a/Modules/horsey-block.json",
           "filename": "horsey-block.json",
           "sha256": "9c10a1a15b9a9182f8701c419a0306a5dede38741732694a94988756b2a5f4d1"
         },
         {
           "byteCount": 6412930,
-          "downloadURL": "https://raw.githubusercontent.com/nugtiger-beep/marvel-masters-updates/main/Releases/86910bd045c2c6def3b885d09020078070f2a92691d54832abd3f7f7710b1058/Modules/marvel-masters.json",
+          "downloadURL": "https://raw.githubusercontent.com/nugtiger-beep/marvel-masters-updates/main/Releases/fd3649a7f9e64184971359f0a0fca2af90201e36c7ea81e08cb63e82715f5a8a/Modules/marvel-masters.json",
           "filename": "marvel-masters.json",
           "sha256": "bbcebb87b921659a02aef54db27f733f24f339ccae61d0a2b7fabc90ff445831"
         },
         {
           "byteCount": 987297,
-          "downloadURL": "https://raw.githubusercontent.com/nugtiger-beep/marvel-masters-updates/main/Releases/86910bd045c2c6def3b885d09020078070f2a92691d54832abd3f7f7710b1058/Modules/middle-earth-masters.json",
+          "downloadURL": "https://raw.githubusercontent.com/nugtiger-beep/marvel-masters-updates/main/Releases/fd3649a7f9e64184971359f0a0fca2af90201e36c7ea81e08cb63e82715f5a8a/Modules/middle-earth-masters.json",
           "filename": "middle-earth-masters.json",
           "sha256": "a1595bc94029786c8b6ee4b671bc3a8697999299094e4a95df5b1a74d2d44d8d"
         },
         {
           "byteCount": 31823290,
-          "downloadURL": "https://raw.githubusercontent.com/nugtiger-beep/marvel-masters-updates/main/Releases/86910bd045c2c6def3b885d09020078070f2a92691d54832abd3f7f7710b1058/Modules/modern-masters-block.json",
+          "downloadURL": "https://raw.githubusercontent.com/nugtiger-beep/marvel-masters-updates/main/Releases/fd3649a7f9e64184971359f0a0fca2af90201e36c7ea81e08cb63e82715f5a8a/Modules/modern-masters-block.json",
           "filename": "modern-masters-block.json",
           "sha256": "ccf248708406e55329cdf5b04426b47212841ac2456a6c84be964e512b95ae8c"
         },
         {
           "byteCount": 8825931,
-          "downloadURL": "https://raw.githubusercontent.com/nugtiger-beep/marvel-masters-updates/main/Releases/86910bd045c2c6def3b885d09020078070f2a92691d54832abd3f7f7710b1058/Modules/premodern-block.json",
+          "downloadURL": "https://raw.githubusercontent.com/nugtiger-beep/marvel-masters-updates/main/Releases/fd3649a7f9e64184971359f0a0fca2af90201e36c7ea81e08cb63e82715f5a8a/Modules/premodern-block.json",
           "filename": "premodern-block.json",
           "sha256": "df8c730f0ddb2d1c4438ea50c117b03b59fe1d3a5c3b51a537cf18cb5fd2bc62"
         },
         {
           "byteCount": 4003915,
-          "downloadURL": "https://raw.githubusercontent.com/nugtiger-beep/marvel-masters-updates/main/Releases/86910bd045c2c6def3b885d09020078070f2a92691d54832abd3f7f7710b1058/Modules/tarkir-block.json",
+          "downloadURL": "https://raw.githubusercontent.com/nugtiger-beep/marvel-masters-updates/main/Releases/fd3649a7f9e64184971359f0a0fca2af90201e36c7ea81e08cb63e82715f5a8a/Modules/tarkir-block.json",
           "filename": "tarkir-block.json",
           "sha256": "8b589bffaa1cc816c1087c93ebc440b7b91135a02b877acc334f7efecc36a490"
         },
         {
           "byteCount": 2076061,
-          "downloadURL": "https://raw.githubusercontent.com/nugtiger-beep/marvel-masters-updates/main/Releases/86910bd045c2c6def3b885d09020078070f2a92691d54832abd3f7f7710b1058/Modules/urzas-block.json",
+          "downloadURL": "https://raw.githubusercontent.com/nugtiger-beep/marvel-masters-updates/main/Releases/fd3649a7f9e64184971359f0a0fca2af90201e36c7ea81e08cb63e82715f5a8a/Modules/urzas-block.json",
           "filename": "urzas-block.json",
           "sha256": "aa011790221bf01acdaac47328a3929cfc1389701598fe51224bdaf79c01b7ef"
         }
       ]
     },
-    "publishedAt": "2027-01-01T20:53:08Z",
-    "registryDigest": "3c8ee2c68adbd69e330a8c2ae4d669cf59e5898cd131fdd655d0ae9daff08d92",
-    "releaseID": "CC-MTG-20270101100628-153"
+    "publishedAt": "2027-01-02T02:56:35Z",
+    "registryDigest": "7d2c82c413f05a8cf2f6a47ebb182f01ea1c73a3a3480fa352b4e48880f1d8b3",
+    "releaseID": "CC-MTG-20270101220637-153"
   },
   "publishedAt": "2026-08-18T22:45:00Z",
   "registryDigest": "f74bce2cbdee8eb1012303a0d1c3566c69906d0c5b60757423c308ca910e6f2f",
